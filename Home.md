@@ -1,5 +1,22 @@
 Welcome to the AngularJS wiki!
 
+# Criando o Projeto 
+## Executar os comandos no prompt de comando:
+### - ng new nome-do-projeto (jogo-da-velha)
+### - cd nome-do-projeto (jogo-da-velha)
+### - ng serve (para visualizar o projeto)
+
+## Criando  módulos para o  Projeto 
+### - cd nome-do-projeto (jogo-da-velha)
+### - ng g module nome-do-projeto ( jogo-da-velha) - criará um arquivo dentro do diretorio nome-do-projeto (jogo-da-velha) chamado nome-do-projeto.module.ts
+
+## Criando Componentes do Projeto
+### - ng g component jogo-da-velha
+
+## Criando serviço do Projeto
+### - ng g service jogo-da-velha/shared/jogo-da-velha
+
+
 # VANTAGENS E DESVANTAGENS
 ## Vantagens:
 ### - Produtividade: desenvolvido para que necessite de menos código possível.
